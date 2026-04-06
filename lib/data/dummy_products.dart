@@ -1,0 +1,58 @@
+import 'package:flutter_shop/models/products.dart';
+
+List<Product> products = [
+  Product(
+    id: 1,
+    name: 'Smartphone',
+    imageUrl: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80',
+    price: 699.99,
+    category: 'Electronics',
+    description: 'A high-end smartphone with a sleek design and powerful features.',
+    rating: 4,
+  ),
+  Product(
+    id: 2,
+    name: 'Running Shoes',
+    imageUrl: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80',
+    price: 89.99,
+    category: 'Footwear',
+    description: 'Comfortable and durable running shoes for all terrains.',
+    rating: 5,
+  ),
+  Product(
+    id: 3,
+    name: 'Wireless Headphones',
+    imageUrl: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80',
+    price: 199.99,
+    category: 'Audio',
+    description: 'Noise-cancelling wireless headphones with superior sound quality.',
+    rating: 4,
+  ),
+  Product(
+    id: 4,
+    name: 'Coffee Maker',
+    imageUrl: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80',
+    price: 49.99,
+    category: 'Home Appliances',
+    description: 'Brew the perfect cup of coffee with this easy-to-use coffee maker.',
+    rating: 3,
+  ),
+  Product(
+    id: 5,
+    name: 'Gaming Console',
+    imageUrl: 'https://images.unsplash.com/photo-1486401899868-0e435ed85128?auto=format&fit=crop&w=900&q=80',
+    price: 399.99,
+    category: 'Electronics',
+    description: 'Experience next-gen gaming with this powerful gaming console.',
+    rating: 5,
+  ),
+  Product(
+    id: 6,
+    name: 'Fitness Tracker',
+    imageUrl: 'https://images.unsplash.com/photo-1576243345690-4e4b79b63288?auto=format&fit=crop&w=900&q=80',
+    price: 129.99,
+    category: 'Electronics',
+    description: 'Track your fitness goals and monitor your health with this stylish fitness tracker.',
+    rating: 4,
+  ),
+];
